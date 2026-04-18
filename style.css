@@ -1,0 +1,219 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.container {
+  background: white;
+  padding: 25px;
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h2 {
+  margin-bottom: 10px;
+}
+
+#message {
+  margin-bottom: 15px;
+  color: #16a34a;
+  font-weight: bold;
+}
+
+/* Input section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* INPUT BOX (✨ improved) */
+#todo-input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+#todo-input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102,126,234,0.4);
+}
+
+/* ADD BUTTON */
+#add-btn {
+  padding: 12px 15px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#add-btn:hover {
+  background: #5a67d8;
+}
+
+/* SEARCH BOX */
+#search {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  margin-bottom: 10px;
+}
+
+/* FILTER BUTTONS */
+.filters button {
+  margin: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #e5e7eb;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  background: #d1d5db;
+}
+
+/* CONTROL BUTTONS */
+.controls button {
+  margin: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #f3f4f6;
+  cursor: pointer;
+}
+
+/* TASK LIST */
+li {
+  background: #f9fafb;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+li:hover {
+  background: #eef2ff;
+}
+
+/* BUTTON GROUP */
+.btn-group button {
+  margin-left: 5px;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+.done-btn:hover {
+  background: #16a34a;
+}
+
+/* EDIT BUTTON */
+.edit-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #2563eb;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* COMPLETED TASK */
+.completed {
+  color: #2563eb;
+  text-decoration: line-through;
+}
+
+/* COUNTER */
+#counter {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* before complete */
+.complete-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* after complete */
+.done-btn {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+}
+
+.dark {
+  background: #111827;
+}
+
+/* container */
+.dark .container {
+  background: #1f2937;
+  color: white;
+}
+
+/* input */
+.dark #todo-input,
+.dark #search {
+  background: #374151;
+  color: white;
+  border: none;
+}
+
+/* list items */
+.dark li {
+  background: #374151;
+  color: white;
+}
+
+/* buttons */
+.dark button {
+  opacity: 0.9;
+}

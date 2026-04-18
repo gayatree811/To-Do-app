@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2 id="welcome"></h2>
+  <p id="message"></p>
+
+  <div class="input-section">
+    <input type="text" id="todo-input" placeholder="Enter task">
+    <button id="add-btn">Add</button>
+  </div>
+
+  <!-- Search -->
+  <input type="text" id="search" placeholder="Search task">
+
+  <!-- Filters -->
+  <div class="filters">
+    <button id="all">All</button>
+    <button id="completed">Completed</button>
+    <button id="pending">Pending</button>
+  </div>
+
+  <!-- Controls -->
+  <div class="controls">
+    <button id="show-history">Show Completed</button>
+    <button id="clear-all">Clear All</button>
+    <button id="toggle-mode">🌙</button>
+  </div>
+
+  <p id="counter"></p>
+
+  <ul id="todo-list"></ul>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
